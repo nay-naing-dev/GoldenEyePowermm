@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><rect width="44" height="44" rx="8" fill="#102a43"/><g fill="none" stroke="#e7c385" stroke-width="2"><path d="M4 22Q22 2 40 22Q22 42 4 22Z"/><circle cx="22" cy="22" r="8"/></g><circle cx="22" cy="22" r="3" fill="#e7c385"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 134" role="img" aria-labelledby="title">
+  <title id="title">Golden Eye Power Logistics</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .band { animation: reveal 560ms ease-out backwards; }
+      .middle { animation-delay: 130ms; }
+      .eye { animation-delay: 260ms; }
+      .light {
+        transform-origin: 103px 41px;
+        animation: glint 680ms 760ms both;
+      }
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(9px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes glint {
+      0% { transform: scale(0); }
+      60% { transform: scale(1.18); }
+      100% { transform: scale(1); }
+    }
+  </style>
+  <path fill="white" stroke="white" stroke-width="5" stroke-linejoin="round"
+        d="M4 24H59L79 4H145L165 24H220V110H184L164 130H60L40 110H4Z"/>
+  <path class="band" fill="#30328b"
+        d="M4 89H28L50 111H174L196 89H220V110H184L164 130H60L40 110H4Z"/>
+  <path class="band middle" fill="#00afe4"
+        d="M4 57H41L66 82H158L183 57H220V83H166L146 103H78L58 83H4Z"/>
+  <path class="band eye" fill="#fbb119"
+        d="M4 24H59L77 6Q79 4 82 4H142Q145 4 147 6L165 24H220V50H181L157 26
+           Q145 18 146 33V41A34 34 0 0 1 78 41V33Q79 18 67 26L43 50H4Z"/>
+  <g class="light" fill="white">
+    <circle cx="103" cy="41" r="10"/>
+    <circle cx="125" cy="29" r="3.5"/>
+  </g>
+</svg>

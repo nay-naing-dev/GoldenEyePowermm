@@ -24,11 +24,11 @@ const offices = [
     "ရနောင်း၊ Pak Nam၊ Kitpaisarn Khao Nang Hong ဆိပ်ခံတံတား၊ ထိုင်းနိုင်ငံ ၈၅၀၀၀",
   ],
   [
-    "Kawthoung",
+    "Kawthaung",
     "ကော့သောင်း",
     9.9833,
     98.5512,
-    "Supa One House, Shwe Min Wun Central Road, in front of Garden Hotel, Kawthoung",
+    "Supa One House, Shwe Min Wun Central Road, in front of Garden Hotel, Kawthaung",
     "Supa One House၊ ရွှေမင်းဝံ ဗဟိုလမ်း၊ Garden Hotel ရှေ့၊ ကော့သောင်း",
   ],
 ];

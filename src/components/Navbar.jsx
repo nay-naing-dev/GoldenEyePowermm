@@ -7,8 +7,12 @@ import { useLanguage } from "../hooks/useLanguage";
 export function Brand() {
   return (
     <a className="brand" href="#home">
-      <img alt="" width="38" height="38" src="/mark.svg" />
-      {company.name}
+      <img
+        alt={company.name + " Logistics"}
+        width="224"
+        height="134"
+        src="/mark.svg"
+      />
     </a>
   );
 }

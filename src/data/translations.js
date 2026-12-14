@@ -5,7 +5,7 @@ const copy = {
   ],
   sector: ["International trading & commerce", "နိုင်ငံတကာ ကုန်သွယ်ရေး"],
   intro: [
-    "A Myanmar trading company with offices in Yangon, Myawaddy, Kawthoung and Ranong.",
+    "A Myanmar trading company with offices in Yangon, Myawaddy, Kawthaung and Ranong.",
     "ရန်ကုန်၊ မြဝတီ၊ ကော့သောင်းနှင့် ရနောင်းတွင် ရုံးများရှိသော မြန်မာကုန်သွယ်ရေးကုမ္ပဏီ။",
   ],
   explore: ["Explore our locations", "တည်နေရာများ ကြည့်ရန်"],

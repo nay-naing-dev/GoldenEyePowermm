@@ -109,14 +109,14 @@ nav,
   gap: 22px;
 }
 .brand {
-  font:
-    600 22px Georgia,
-    serif;
-  gap: 10px;
-  white-space: nowrap;
+  width: 112px;
+}
+.bar .brand {
+  width: 92px;
 }
 .brand img {
-  width: 36px;
+  width: 100%;
+  height: auto;
 }
 .bar nav {
   margin-left: auto;
@@ -435,8 +435,8 @@ footer p {
   .navcta {
     display: none;
   }
-  .brand {
-    font-size: 19px;
+  .bar .brand {
+    width: 78px;
   }
   .hero {
     background-image:
