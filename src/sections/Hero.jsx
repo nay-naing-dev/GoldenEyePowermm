@@ -21,7 +21,7 @@ export default function Hero() {
               {t.contact}
             </Button>
           </div>
-        </motion.div>
+        </motion.div><img className="cover-art" src="/images/pamphlet-cover.jpg" alt="Golden Eye Power Logistics" />
       </div>
     </section>
   );

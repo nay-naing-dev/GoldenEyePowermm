@@ -1,6 +1,6 @@
 export const company = {
   name: "Golden Eye Power",
-  email: "contact@goldeneyemm.com",
-  phones: ["+959880583755", "+959880912814"],
-  facebook: "",
+  email: "goldeneyepowerlogistics@gmail.com",
+  phones: ["+959880583751", "+959880583729"],
+  facebook: "https://www.facebook.com/share/1dKZfR2nZa/",
 };

@@ -1,5 +1,4 @@
 import { company } from "../data/company";
-import { locations } from "../data/locations";
 import { useLanguage } from "../hooks/useLanguage";
 import SectionHeading from "../components/SectionHeading";
 export default function Contact() {
@@ -22,13 +21,8 @@ export default function Contact() {
           ))}
         </div>
         <div>
-          <h3>{t.nav[3]}</h3>
-          <a href={locations[0].directionsUrl}>{t.directions} ↗</a>
-          {company.facebook ? (
-            <a href={company.facebook}>Facebook</a>
-          ) : (
-            <p>{t.social}</p>
-          )}
+          <h3>{t.website}</h3><a href="https://www.goldeneyepowermm.com">www.goldeneyepowermm.com</a>
+          <h3>{t.social}</h3><a href="https://www.facebook.com/share/1dKZfR2nZa/">www.facebook.com/goldeneyepowermm</a>
         </div>
       </div>
     </section>

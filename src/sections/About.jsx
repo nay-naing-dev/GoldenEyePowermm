@@ -1,4 +1,4 @@
-﻿import SectionHeading from "../components/SectionHeading";
+import SectionHeading from "../components/SectionHeading";
 import { useLanguage } from "../hooks/useLanguage";
 export default function About() {
   const { t } = useLanguage();
@@ -15,14 +15,7 @@ export default function About() {
         <small>{t.profile}</small>
         <SectionHeading>{t.about}</SectionHeading>
         <p>{t.background}</p>
-        <dl>
-          {[t.mission, t.vision].map((x) => (
-            <div key={x}>
-              <dt>{x}</dt>
-              <dd>{t.pending}</dd>
-            </div>
-          ))}
-        </dl>
+        <a className="profile-link" href="/company-profile.pdf">{t.brochure} (PDF) ↗</a>
       </div>
     </section>
   );
