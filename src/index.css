@@ -559,6 +559,66 @@ header, header.solid,footer,.network,.brand-panel {background:#292d3b;color:whit
 footer .brand {
   width: fit-content;
 }
+
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  background: #0d2437;
+  color: white;
+  opacity: 1;
+  transition: opacity 350ms ease, visibility 350ms ease;
+}
+.loading-screen.is-exiting {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.loading-content {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  padding: 24px;
+  text-align: center;
+}
+.loading-content img {
+  width: min(224px, 56vw);
+  height: auto;
+  animation: loading-logo 1.4s ease-in-out infinite;
+}
+.loading-content > span {
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.loading-indicator {
+  width: 104px;
+  height: 3px;
+  overflow: hidden;
+  background: #ffffff30;
+}
+.loading-indicator span {
+  display: block;
+  width: 38%;
+  height: 100%;
+  background: var(--gold);
+  animation: loading-progress 900ms ease-in-out infinite;
+}
+@keyframes loading-logo {
+  50% { transform: scale(1.035); }
+}
+@keyframes loading-progress {
+  from { transform: translateX(-110%); }
+  to { transform: translateX(280%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loading-screen { transition: none; }
+  .loading-content img,
+  .loading-indicator span { animation: none; }
+}
 @media (max-width: 1100px) {
   .bar { gap: 12px; }
   .bar nav { gap: 12px; }

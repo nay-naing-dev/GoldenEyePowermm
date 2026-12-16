@@ -10,11 +10,13 @@ import LocationNetwork from "./sections/LocationNetwork/LocationNetwork";
 import Contact from "./sections/Contact";
 import BrandMarquee from "./sections/BrandMarquee";
 import { Language, useLanguageState } from "./hooks/useLanguage";
+import LoadingScreen from "./components/LoadingScreen";
 export default function App() {
   const language = useLanguageState();
   return (
     <Language.Provider value={language}>
       <MotionConfig reducedMotion="user">
+        <LoadingScreen />
         <a href="#content" className="skip">
           {language.t.skip}
         </a>

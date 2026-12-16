@@ -2,10 +2,10 @@ const offices = [
   [
     "Yangon",
     "ရန်ကုန်",
-    16.80528,
-    96.15611,
-    "No. 197(A), Ingyin Myaing (1) Street, 23 Quarter, Thuwunna, Thingangyun Township, Yangon Region, Myanmar",
-    "အမှတ် ၁၉၇(က)၊ အင်ကြင်းမြိုင် (၁) လမ်း၊ ၂၃ ရပ်ကွက်၊ သုဝဏ္ဏ၊ သင်္ဃန်းကျွန်းမြို့နယ်၊ ရန်ကုန်တိုင်း",
+    16.816299,
+    96.1921591,
+    "Golden Eye Power Co.Ltd.",
+    "Golden Eye Power Co.Ltd.",
   ],
   [
     "Myawaddy",
