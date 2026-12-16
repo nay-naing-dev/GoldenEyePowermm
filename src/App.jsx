@@ -8,6 +8,7 @@ import FAQ from "./sections/FAQ";
 import News from "./sections/News";
 import LocationNetwork from "./sections/LocationNetwork/LocationNetwork";
 import Contact from "./sections/Contact";
+import BrandMarquee from "./sections/BrandMarquee";
 import { Language, useLanguageState } from "./hooks/useLanguage";
 export default function App() {
   const language = useLanguageState();
@@ -22,7 +23,7 @@ export default function App() {
           <Hero />
           <About />
           <Services />
-          <section className="brand-panel"><div className="inner section"><h2>{language.t.brands}</h2><img loading="lazy" src="/images/pamphlet-brands.jpg" alt="Popular Group, SCG SmartBoard, Fortune Tires, Huhtamaki, Gyproc, SCGC, Dawn, ABC, Heineken, Epson, FlexOffice, Giordano, JBL, Kodomo, KSH, PEP, Mobil, Ovaltine and other brands from the company brochure" /></div></section>
+          <BrandMarquee />
           <News />
           <LocationNetwork />
           <FAQ />

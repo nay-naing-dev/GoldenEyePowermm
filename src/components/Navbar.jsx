@@ -8,12 +8,14 @@ export function Brand() {
   return (
     <a className="brand" href="#home">
       <img
-        alt={company.name + " Logistics"}
+        alt=""
         width="224"
         height="134"
         src="/mark.svg"
       />
+      <span className="brand-name">{company.name}</span>
     </a>
+    
   );
 }
 export default function Navbar() {
